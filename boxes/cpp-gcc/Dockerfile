@@ -1,4 +1,4 @@
-FROM gcc:15.3 AS gcc
+FROM gcc:16.2.0 AS gcc
 
 FROM esolang/ubuntu-base
 
