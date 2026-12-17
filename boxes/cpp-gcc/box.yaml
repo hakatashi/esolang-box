@@ -1,0 +1,14 @@
+name: C++ (GCC)
+link: "https://gcc.gnu.org/"
+parent: ubuntu-base
+tests:
+  hello:
+    file: hello.cpp
+    expected: "Hello, World!\n"
+  cat:
+    file: cat.cpp
+    stdin: meow
+    expected: meow
+credits:
+  hello.cpp: Original
+  cat.cpp: Original
