@@ -231,6 +231,7 @@ group "default" {
     "basic-retrobasic",
     "cpp-clang",
     "cpp-compile-time-clang",
+    "cpp-gcc",
     "crystal",
     "csound",
     "d-dmd",
@@ -2173,6 +2174,14 @@ target "cpp-compile-time-clang" {
     "esolang/cpp-clang" = "target:cpp-clang"
   }
   tags = ["esolang/cpp-compile-time-clang:latest", "esolang/cpp-compile-time-clang:2.6.0"]
+}
+
+target "cpp-gcc" {
+  context = "boxes/cpp-gcc"
+  contexts = {
+    "esolang/ubuntu-base" = "target:ubuntu-base"
+  }
+  tags = ["esolang/cpp-gcc:latest", "esolang/cpp-gcc:2.6.0"]
 }
 
 target "crystal" {

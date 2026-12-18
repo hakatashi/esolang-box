@@ -1,0 +1,9 @@
+#!/bin/sh
+
+infile=$(realpath "$1")
+ln -sf "$infile" /tmp/code.cpp
+/usr/local/bin/g++ -Wall -O2 -std=c++17 /tmp/code.cpp -o /tmp/code -lm
+
+cat - | /tmp/code
+
+rm /tmp/code.cpp /tmp/code
