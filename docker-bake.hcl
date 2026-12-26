@@ -55,6 +55,7 @@ group "default" {
     "osecpu",
     "osecpu-aska",
     "piet",
+    "piet-pietric",
     "python1",
     "python2",
     "aubergine",
@@ -692,6 +693,14 @@ target "piet" {
     "esolang/build-base" = "target:build-base"
   }
   tags = ["esolang/piet:latest", "esolang/piet:2.6.0"]
+}
+
+target "piet-pietric" {
+  context = "boxes/piet-pietric"
+  contexts = {
+    "esolang/build-base" = "target:build-base"
+  }
+  tags = ["esolang/piet-pietric:latest", "esolang/piet-pietric:2.6.0"]
 }
 
 target "python1" {

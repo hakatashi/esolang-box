@@ -1,0 +1,19 @@
+#!/bin/sh
+
+infile=$(realpath "$1")
+
+# Pietric tells images from text files (hex color codes) by the file extension,
+# so give the input one according to its magic number.
+case "$(head -c 4 "$infile" | od -An -tx1 | tr -d ' \n')" in
+  89504e47) ext=png ;;
+  47494638) ext=gif ;;
+  424d*) ext=bmp ;;
+  *) ext=txt ;;
+esac
+
+dir=$(mktemp -d)
+ln -s "$infile" "$dir/code.$ext"
+
+/usr/local/bin/Pietric "$dir/code.$ext" -o "$dir/code" && "$dir/code"
+
+rm -rf "$dir"

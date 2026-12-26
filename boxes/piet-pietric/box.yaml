@@ -1,0 +1,14 @@
+name: Piet (Pietric)
+link: "https://github.com/sh-mug/Pietric"
+parent: build-base
+tests:
+  hello:
+    file: hello.png
+    expected: "Hello, world!\n"
+  cat:
+    file: cat.png
+    stdin: meow
+    expected: meow
+credits:
+  hello.png: "[Thomas Schoch](https://www.dangermouse.net/esoteric/piet/samples.html)"
+  cat.png: "[DNEK](https://github.com/dnek)"
