@@ -239,6 +239,7 @@ group "default" {
     "d-gdc",
     "ed",
     "egison",
+    "emacs",
     "emojicode",
     "factor",
     "fugue",
